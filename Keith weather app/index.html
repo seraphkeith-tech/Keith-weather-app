@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <!-- Link to the external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Main container for the weather application -->
+    <div class="weather-container">
+        <h1>Weather App</h1>
+       
+        <!-- Search section containing input field and button -->
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="Enter city name (e.g., London)">
+            <button id="search-btn">Search</button>
+        </div>
+
+        <!-- Section to display error messages (hidden by default) -->
+        <div id="error-message" class="hidden">
+            <p>City not found. Please try again.</p>
+        </div>
+
+        <!-- Section to display the fetched weather data (hidden by default) -->
+        <div id="weather-info" class="hidden">
+            <h2 id="city-name">--</h2>
+            <div class="weather-main">
+                <!-- Weather icon will be injected here via JS -->
+                <img id="weather-icon" src="" alt="Weather Icon">
+                <h1 id="temperature">--°C</h1>
+            </div>
+            <h3 id="description">--</h3>
+           
+            <!-- Additional weather details -->
+            <div class="weather-details">
+                <div class="detail">
+                    <span>Humidity:</span>
+                    <span id="humidity">--%</span>
+                </div>
+                <div class="detail">
+                    <span>Wind Speed:</span>
+                    <span id="wind-speed">-- km/h</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Link to the external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html> 

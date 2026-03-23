@@ -1,0 +1,134 @@
+/* Reset default margins and paddings for consistent styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Center the app on the screen with a nice gradient background */
+body {
+    background: linear-gradient(135deg, #6dd5ed, #2193b0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #333;
+}
+
+/* Styling the main weather widget card */
+.weather-container {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.weather-container h1 {
+    margin-bottom: 1.5rem;
+    color: #2193b0;
+}
+
+/* Layout for the search input and button */
+.search-box {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+}
+
+/* Styling the input field */
+.search-box input {
+    width: 70%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    outline: none;
+}
+
+.search-box input:focus {
+    border-color: #2193b0;
+}
+
+/* Styling the search button */
+.search-box button {
+    width: 25%;
+    background-color: #2193b0;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.3s ease;
+}
+
+.search-box button:hover {
+    background-color: #176f85;
+}
+
+/* Central weather display area */
+.weather-main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 1rem 0;
+}
+
+.weather-main h1 {
+    font-size: 3.5rem;
+    margin: 0;
+    color: #333;
+}
+
+#weather-icon {
+    width: 80px;
+    height: 80px;
+}
+
+#description {
+    text-transform: capitalize;
+    margin-bottom: 1.5rem;
+    font-weight: 500;
+    color: #555;
+}
+
+/* Container for humidity and wind speed */
+.weather-details {
+    display: flex;
+    justify-content: space-around;
+    background-color: #f1f1f1;
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+.detail {
+    display: flex;
+    flex-direction: column;
+}
+
+.detail span:first-child {
+    font-size: 0.85rem;
+    color: #777;
+}
+
+.detail span:last-child {
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+/* Error message styling */
+#error-message p {
+    color: #d9534f;
+    background-color: #fdf7f7;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #d9534f;
+}
+
+/* Utility class to hide elements */
+.hidden {
+    display: none !important;
+} 
